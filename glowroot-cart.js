@@ -45,7 +45,7 @@
 
   function getProductImage(product) {
     if (product.image.startsWith("assets/")) {
-      return `${window.location.pathname.includes("/glowroot/") ? "../" : ""}${product.image}`;
+      return `${window.location.pathname.includes("/glowroot/") ? "js/" : "glowroot/js/"}${product.image}`;
     }
     if (product.image.includes("/")) return product.image;
     const source = product.image.startsWith("photo-")
