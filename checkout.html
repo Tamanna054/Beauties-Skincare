@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Complete your Beauties skincare order.">
+  <meta name="theme-color" content="#fff8f0">
+  <meta property="og:title" content="Beauties | Thoughtful skincare for your skin">
+  <meta property="og:description" content="Discover gentle skincare, a routine that feels right, and thoughtful daily essentials.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/photo-1601049541289-9b1b7bbbfe19.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="glowroot/favicon.svg">
+  <title>Checkout | Beauties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="checkout.css">
+  <script src="products.js" defer></script>
+  <script src="glowroot/js/cart.js" defer></script>
+  <script src="glowroot/js/components.js" defer></script>
+  <script src="checkout.js" defer></script>
+</head>
+<body>
+  <header class="checkout-header"><a class="wordmark" href="index.html">Beauties<span>.</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="products.html">Shop</a><a href="quiz.html">Skin Quiz</a><a href="routine.html">Routine Guide</a><a href="tips.html">Tips &amp; Ingredients</a><a href="contact.html">Contact</a><a href="glowroot-cart.html">Bag <span id="cart-count">0</span></a></nav></header>
+  <main class="checkout-page">
+    <nav class="checkout-breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="glowroot-cart.html">Your bag</a><span>/</span><span aria-current="page">Checkout</span></nav>
+    <div class="checkout-heading"><p class="eyebrow">Almost yours</p><h1>Delivery <em>details</em></h1><p>Fill in your details to place your order.</p></div>
+    <div class="checkout-layout" id="checkout-layout">
+      <form class="checkout-form" id="checkout-form">
+        <section class="checkout-card" aria-labelledby="delivery-title">
+          <h2 id="delivery-title">Where should we deliver?</h2>
+          <div class="checkout-fields">
+            <label class="field-wide">Name<input name="name" autocomplete="name" required minlength="2" maxlength="100"></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+            <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" title="Enter a 10-digit phone number" required maxlength="10"></label>
+            <label class="field-wide">Address<textarea name="address" autocomplete="street-address" rows="3" required minlength="5" maxlength="250"></textarea></label>
+            <label>City<input name="city" autocomplete="address-level2" required minlength="2" maxlength="80"></label>
+            <label>PIN code<input name="postalCode" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{6}" title="Enter a 6-digit PIN code" required maxlength="6"></label>
+          </div>
+        </section>
+        <p class="checkout-status" id="checkout-status" role="status" aria-live="polite"></p>
+        <button class="checkout-submit" id="checkout-submit" type="submit">Place order</button>
+      </form>
+      <aside class="checkout-card order-card" aria-labelledby="order-title">
+        <h2 id="order-title">Your order</h2>
+        <div class="checkout-items" id="checkout-items"></div>
+        <div class="checkout-totals">
+          <p><span>Subtotal</span><strong id="checkout-subtotal">₹0</strong></p>
+          <p id="checkout-discount-row" hidden><span>Discount <span id="checkout-discount-code"></span></span><strong id="checkout-discount">−₹0</strong></p>
+          <p><span>Shipping</span><strong id="checkout-shipping">₹0</strong></p>
+          <p class="checkout-total"><span>Total</span><strong id="checkout-total">₹0</strong></p>
+        </div>
+        <p class="checkout-order-note">This preview does not send orders to a store.</p>
+      </aside>
+    </div>
+    <section class="checkout-success" id="checkout-success" hidden aria-live="polite">
+      <span aria-hidden="true">✓</span><p class="eyebrow">Order received</p><h2>Order placed</h2><p id="order-confirmation"></p><a class="checkout-submit" href="products.html">Continue shopping</a>
+    </section>
+  </main>
+  <footer class="checkout-footer">Thoughtful care for every kind of skin.</footer>
+</body>
+</html>

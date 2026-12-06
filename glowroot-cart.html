@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review and update your Beauties skincare bag.">
+  <meta name="theme-color" content="#fff8f0">
+  <meta property="og:title" content="Beauties | Thoughtful skincare for your skin">
+  <meta property="og:description" content="Discover gentle skincare, a routine that feels right, and thoughtful daily essentials.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/photo-1601049541289-9b1b7bbbfe19.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="glowroot/favicon.svg">
+  <title>Your Bag | Beauties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="products.css">
+  <link rel="stylesheet" href="glowroot-cart.css">
+  <script src="products.js" defer></script>
+  <script src="glowroot/js/cart.js" defer></script>
+  <script src="glowroot/js/components.js" defer></script>
+  <script src="glowroot-cart.js" defer></script>
+</head>
+<body>
+  <div class="announcement-bar">Glow naturally, feel beautiful <span aria-hidden="true">✦</span> Free shipping on orders over ₹499</div>
+  <header class="site-header">
+    <nav class="main-nav page-width" aria-label="Main navigation">
+      <a class="wordmark" href="index.html" aria-label="Beauties home">Beauties<span aria-hidden="true">.</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a><a href="products.html">Shop</a><a href="routine.html">Routine Guide</a><a href="quiz.html">Skin Quiz</a>
+      </div>
+      <a class="icon-button cart-trigger cart-page-badge" href="glowroot-cart.html" aria-label="Shopping bag, 0 items" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="counter" id="cart-count" aria-live="polite">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="cart-page page-width">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="products.html">Shop</a><span aria-hidden="true">/</span><span aria-current="page">Your bag</span></nav>
+    <header class="cart-page-heading"><p class="eyebrow">A little care, coming right up</p><h1>Your Beauties <em>Bag</em></h1><p>Review your skincare essentials before you go.</p></header>
+
+    <section class="cart-empty" id="cart-empty" hidden aria-labelledby="empty-title">
+      <span class="empty-art" aria-hidden="true">🛍️</span><h2 id="empty-title">Your bag is waiting for a little glow.</h2><p>Discover gentle essentials made for your skin.</p><a class="button button-dark" href="products.html">Continue shopping</a>
+    </section>
+
+    <div class="cart-content" id="cart-content">
+      <section class="cart-list" aria-labelledby="bag-title">
+        <div class="cart-list-heading"><h2 id="bag-title">In your bag <span id="item-count"></span></h2><a href="products.html">Continue shopping <span aria-hidden="true">→</span></a></div>
+        <div class="cart-items" id="cart-items" aria-live="polite"></div>
+        <button class="clear-cart" id="clear-cart" type="button">Clear bag</button>
+      </section>
+
+      <aside class="order-summary" aria-labelledby="summary-title">
+        <p class="eyebrow">The lovely details</p><h2 id="summary-title">Order summary</h2>
+        <div class="summary-lines">
+          <p><span>Subtotal</span><strong id="subtotal">₹0</strong></p>
+          <p><span>Shipping</span><strong id="shipping">₹0</strong></p>
+          <p id="cart-discount-row" hidden><span>Discount <span id="cart-discount-code"></span></span><strong id="cart-discount">−₹0</strong></p>
+        </div>
+        <form class="cart-coupon-form" id="cart-coupon-form">
+          <label for="cart-coupon-code">Promo code</label>
+          <div class="cart-coupon-entry"><input id="cart-coupon-code" name="coupon" autocomplete="off" placeholder="Try GLOW10"><button type="submit">Apply</button></div>
+          <p class="coupon-message" id="cart-coupon-message" role="status" aria-live="polite"></p>
+          <button class="remove-coupon" id="remove-coupon" type="button" hidden>Remove coupon</button>
+        </form>
+        <p class="shipping-note" id="shipping-note" aria-live="polite"></p>
+        <div class="grand-total"><span>Total</span><strong id="grand-total">₹0</strong></div>
+        <p class="checkout-notice"><strong>Cash on Delivery available.</strong> Complete your delivery details to place your order. Online card payments aren’t enabled yet.</p>
+        <a class="button button-primary checkout-button" href="checkout.html?source=glowroot">Continue to checkout <span aria-hidden="true">→</span></a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner page-width"><a class="wordmark" href="index.html">Beauties<span aria-hidden="true">.</span></a><p>Glow naturally, feel beautiful.</p><nav aria-label="Footer navigation"><a href="routine.html">Routine Guide</a><a href="quiz.html">Skin Quiz</a><a href="products.html">Shop</a></nav></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

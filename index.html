@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Beauties makes skincare feel simple. Discover your skin type, find your routine, and shop thoughtful daily essentials.">
+  <meta name="theme-color" content="#fff8f0">
+  <meta property="og:title" content="Beauties | Thoughtful skincare for your skin">
+  <meta property="og:description" content="Discover gentle skincare, a routine that feels right, and thoughtful daily essentials.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/photo-1601049541289-9b1b7bbbfe19.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="glowroot/favicon.svg">
+  <title>Beauties | Glow naturally, feel beautiful</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet"> 
+  <link rel="stylesheet" href="glowroot/css/base.css">
+  <link rel="stylesheet" href="glowroot/css/index.css">
+  <script src="products.js" defer></script>
+  <script src="glowroot/js/cart.js" defer></script>
+  <script src="glowroot/js/products.js" defer></script>
+  <script src="glowroot/js/components.js" defer></script>
+  <script src="glowroot/js/index.js" defer></script>
+</head>
+<body class="home-page" id="top">
+  <div class="announcement-bar">A softer ritual starts here <span aria-hidden="true">✦</span> Thoughtful care for every skin type</div>
+
+  <header class="site-header">
+    <nav class="main-nav page-width" aria-label="Main navigation">
+      <a class="wordmark" href="index.html" aria-label="Beauties home">Beauties<span aria-hidden="true">.</span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="primary-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="products.html">Products</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="routine.html">Routine</a>
+        <a href="#tips">Tips</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span aria-hidden="true">☾</span><span class="theme-toggle-text">Theme</span></button>
+        <a class="cart-link" href="glowroot-cart.html" aria-label="Shopping bag, 0 items">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+          <span>Bag</span><span class="cart-count" id="cart-count" aria-live="polite" aria-atomic="true">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero page-width" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Skincare, made simple</p>
+        <h1 id="hero-title">Good skin.<br><em>Good days.</em></h1>
+        <p>Find the daily essentials your skin will love.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="products.html">Shop the edit <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="quiz.html">Find your routine</a>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-label="Skincare essentials in natural light">
+        <img data-product-photo data-product-category="Serum" src="assets/images/photo-1601049541289-9b1b7bbbfe19.jpg" alt="Applying a daily moisturizer" fetchpriority="high">
+        <span class="hero-art-caption">Your everyday, elevated</span>
+      </div>
+    </section>
+
+    <section class="trust-strip page-width" aria-label="Our promises">
+      <div class="trust-item"><span class="trust-icon" aria-hidden="true">♡</span><span>Cruelty-free</span></div>
+      <div class="trust-item"><span class="trust-icon" aria-hidden="true">✦</span><span>Dermatologist tested</span></div>
+      <div class="trust-item"><span class="trust-icon" aria-hidden="true">↗</span><span>Free delivery above ₹499</span></div>
+    </section>
+
+    <section class="skin-section section-pad" aria-labelledby="skin-title" id="tips">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Care, tailored to you</p>
+        <h2 id="skin-title">Shop by <em>skin type</em></h2>
+      </div>
+      <div class="skin-grid page-width">
+        <a class="skin-card reveal" href="products.html?type=oily"><img data-product-photo data-product-category="Toner" src="assets/images/photo-1616394584738-fc6e612e71b9.jpg" alt="Lightweight skincare for oily skin" loading="lazy"><span class="skin-card-label">Oily</span><span class="skin-card-arrow" aria-hidden="true">↗</span></a>
+        <a class="skin-card reveal" href="products.html?type=dry"><img data-product-photo data-product-category="Moisturizer" src="assets/images/photo-1556228720-195a672e8a03.jpg" alt="Nourishing skincare for dry skin" loading="lazy"><span class="skin-card-label">Dry</span><span class="skin-card-arrow" aria-hidden="true">↗</span></a>
+        <a class="skin-card reveal" href="products.html?type=combination"><img data-product-photo data-product-category="Serum" src="assets/images/photo-1611930022073-b7a4ba5fcccd.jpg" alt="Balanced skincare for combination skin" loading="lazy"><span class="skin-card-label">Combination</span><span class="skin-card-arrow" aria-hidden="true">↗</span></a>
+        <a class="skin-card reveal" href="products.html?type=sensitive"><img data-product-photo data-product-category="Cleanser" src="assets/images/photo-1556229010-6c3f2c9ca5f8.jpg" alt="Gentle skincare for sensitive skin" loading="lazy"><span class="skin-card-label">Sensitive</span><span class="skin-card-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="featured-section section-pad" aria-labelledby="featured-title">
+      <div class="section-heading section-heading-row page-width reveal">
+        <div><p class="eyebrow">Little things, lovely results</p><h2 id="featured-title">Loved by your <em>skin</em></h2></div>
+        <a class="text-link" href="products.html">Shop all products <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="featured-grid page-width" id="featured-products" aria-live="polite" aria-busy="true">
+        <article class="featured-product featured-skeleton" aria-hidden="true"><div class="skeleton-photo"></div><div class="skeleton-lines"><span></span><span></span><span></span></div></article>
+        <article class="featured-product featured-skeleton" aria-hidden="true"><div class="skeleton-photo"></div><div class="skeleton-lines"><span></span><span></span><span></span></div></article>
+        <article class="featured-product featured-skeleton" aria-hidden="true"><div class="skeleton-photo"></div><div class="skeleton-lines"><span></span><span></span><span></span></div></article>
+        <article class="featured-product featured-skeleton" aria-hidden="true"><div class="skeleton-photo"></div><div class="skeleton-lines"><span></span><span></span><span></span></div></article>
+      </div>
+    </section>
+
+    <section class="how-section section-pad" aria-labelledby="how-title">
+      <div class="section-heading reveal"><p class="eyebrow">No guesswork, just good care</p><h2 id="how-title">Your glow, in <em>three little steps</em></h2></div>
+      <div class="how-grid page-width">
+        <article class="how-card reveal"><span class="how-icon" aria-hidden="true">🪞</span><span class="step-number">01</span><h3>Take the quiz</h3><p>A few quick questions help you understand what your skin might need.</p><a class="text-link" href="quiz.html">Find your skin type →</a></article>
+        <article class="how-card reveal"><span class="how-icon" aria-hidden="true">📝</span><span class="step-number">02</span><h3>Get your routine</h3><p>Explore simple morning and night steps designed around your skin type.</p><a class="text-link" href="routine.html">Build your routine →</a></article>
+        <article class="how-card reveal"><span class="how-icon" aria-hidden="true">🛍️</span><span class="step-number">03</span><h3>Shop your favourites</h3><p>Choose thoughtful essentials that make your daily ritual feel lovely.</p><a class="text-link" href="products.html">Browse products →</a></article>
+      </div>
+    </section>
+
+    <section class="slider-section page-width section-pad" aria-labelledby="slider-title">
+      <div class="slider-copy reveal"><p class="eyebrow">Real skin, real gentle care</p><h2 id="slider-title">Progress looks good <em>on you</em></h2><p>Healthy skin is a journey, not a before-and-after promise. Keep your routine gentle, give it time, and celebrate how your skin feels.</p><a class="text-link" href="routine.html">Explore a gentle routine →</a></div>
+      <div class="comparison reveal">
+        <div class="comparison-stage" id="comparison-stage" style="--slider-position: 50%">
+          <div class="comparison-panel comparison-before"><span class="face-illustration" aria-hidden="true">🌥️</span><strong>My skin, today</strong><small>Every skin day is valid.</small></div>
+          <div class="comparison-panel comparison-after"><span class="face-illustration" aria-hidden="true">🌤️</span><strong>My skin, in its rhythm</strong><small>Little steps, gentle care.</small></div>
+          <span class="comparison-divider" aria-hidden="true"><span>↔</span></span>
+          <span class="comparison-label label-before">TODAY</span><span class="comparison-label label-after">YOUR PACE</span>
+        </div>
+        <label class="visually-hidden" for="comparison-range">Move the comparison slider</label>
+        <input id="comparison-range" class="comparison-range" type="range" min="10" max="90" value="50" aria-label="Move comparison divider">
+        <p class="slider-caption">A gentle routine is about feeling good in your skin—not chasing perfection.</p>
+      </div>
+    </section>
+
+    <section class="reviews-section section-pad" aria-labelledby="reviews-title">
+      <div class="section-heading reveal"><p class="eyebrow">Kind words from our community</p><h2 id="reviews-title">A little love for <em>Beauties</em></h2></div>
+      <div class="review-carousel page-width reveal" id="review-carousel" aria-roledescription="carousel" aria-label="Customer reviews">
+        <div class="review-card" id="review-card" aria-live="polite" aria-atomic="true"></div>
+        <div class="carousel-controls">
+          <button type="button" id="review-prev" aria-label="Previous review">←</button>
+          <div class="carousel-dots" id="carousel-dots" aria-label="Choose a review"></div>
+          <button type="button" id="review-next" aria-label="Next review">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section section-pad" aria-labelledby="newsletter-title">
+      <div class="newsletter-inner page-width reveal">
+        <div><p class="eyebrow">A note from Beauties</p><h2 id="newsletter-title">A little glow in <em>your inbox</em></h2><p>Thoughtful skincare tips, new favourites, and gentle reminders to take a moment for yourself.</p></div>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label for="newsletter-email">Your email address</label>
+          <div class="newsletter-entry"><input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><button class="button button-primary" type="submit">Join the list <span aria-hidden="true">→</span></button></div>
+          <p class="form-message" id="newsletter-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="faq-section page-width section-pad" aria-labelledby="faq-title">
+      <div class="section-heading reveal"><p class="eyebrow">A few things you might wonder</p><h2 id="faq-title">Frequently asked <em>questions</em></h2></div>
+      <div class="faq-list reveal">
+        <details><summary>How do I find my skin type?</summary><div class="faq-answer"><div><p>Take our quick skin quiz. It offers a helpful starting point based on how your skin feels and behaves—your skin can still change over time.</p></div></div></details>
+        <details><summary>How many products should I use?</summary><div class="faq-answer"><div><p>Simple is lovely. Start with a gentle cleanser, moisturizer, and daytime sunscreen, then add other steps gradually if they suit your skin.</p></div></div></details>
+        <details><summary>How long should I try a routine?</summary><div class="faq-answer"><div><p>Give a gentle routine a few weeks while paying attention to comfort. Stop using a product that causes persistent irritation and seek professional advice if needed.</p></div></div></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main page-width">
+      <div class="footer-brand"><a class="wordmark" href="index.html">Beauties<span aria-hidden="true">.</span></a><p>Glow naturally,<br>feel beautiful.</p></div>
+      <div class="footer-column"><h2>Explore</h2><a href="products.html">Products</a><a href="quiz.html">Skin Quiz</a><a href="routine.html">Routine Guide</a><a href="#tips">Skin tips</a></div>
+      <div class="footer-column"><h2>Say hello</h2><a href="mailto:hello@beauties.example">Contact us</a><a href="glowroot-cart.html">Your bag</a></div>
+      <div class="footer-social"><h2>Follow along</h2><a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Beauties on Instagram">ig</a><a href="https://pinterest.com" target="_blank" rel="noreferrer" aria-label="Beauties on Pinterest">p</a></div>
+    </div>
+    <div class="footer-bottom page-width"><p>© <span id="copyright-year"></span> Beauties. All rights reserved.</p><a href="#top">Back to top ↑</a></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

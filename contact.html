@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Get in touch with Beauties for product questions, order help, skincare advice, or feedback.">
+  <meta name="theme-color" content="#fff8f0">
+  <meta property="og:title" content="Beauties | Thoughtful skincare for your skin">
+  <meta property="og:description" content="Discover gentle skincare, a routine that feels right, and thoughtful daily essentials.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/photo-1601049541289-9b1b7bbbfe19.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="glowroot/favicon.svg">
+  <title>Contact Us | Beauties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="contact.css">
+  <script src="products.js" defer></script>
+  <script src="glowroot/js/cart.js" defer></script>
+  <script src="glowroot/js/components.js" defer></script>
+  <script src="contact.js" defer></script>
+</head>
+<body class="contact-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="main-nav page-width" aria-label="Main navigation">
+      <a class="wordmark" href="index.html" aria-label="Beauties home">Beauties<span aria-hidden="true">.</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="routine.html">Routine Guide</a>
+        <a href="tips.html">Tips &amp; Ingredients</a>
+      </div>
+      <a class="contact-nav-link" href="#contact-form">Get in touch <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="contact-hero page-width reveal" aria-labelledby="page-title">
+      <p class="eyebrow"><span aria-hidden="true">✳</span> We’re here for you</p>
+      <h1 id="page-title">Let’s talk <em>good skin days.</em></h1>
+      <p>Questions, a little feedback, or just need a hand with your routine? Send us a note. A real Beauties human will get back to you with care.</p>
+      <a class="hero-scroll" href="#contact-form">Write us a note <span aria-hidden="true">↓</span></a>
+      <span class="hero-sparkle sparkle-one" aria-hidden="true">✳</span>
+      <span class="hero-sparkle sparkle-two" aria-hidden="true">✦</span>
+    </section>
+
+    <section class="contact-layout page-width" aria-label="Contact Beauties">
+      <div class="form-column reveal">
+        <div class="section-intro">
+          <p class="eyebrow">A note is always welcome</p>
+          <h2 id="form-title">How can we <em>help?</em></h2>
+          <p>Share a few details below and we’ll point you in the right direction.</p>
+        </div>
+        <form class="contact-form" id="contact-form" aria-labelledby="form-title" novalidate>
+          <fieldset class="form-fieldset">
+            <legend class="visually-hidden">Your contact details</legend>
+            <div class="form-row">
+              <div class="form-field" data-field="name">
+                <label for="contact-name">Your name <span aria-hidden="true">*</span></label>
+                <div class="input-wrap"><input id="contact-name" name="name" type="text" autocomplete="name" placeholder="e.g. Jamie Lee" required aria-describedby="name-error"><span class="field-status" aria-hidden="true"></span></div>
+                <p class="field-error" id="name-error" aria-live="polite"></p>
+              </div>
+              <div class="form-field" data-field="email">
+                <label for="contact-email">Email address <span aria-hidden="true">*</span></label>
+                <div class="input-wrap"><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-error"><span class="field-status" aria-hidden="true"></span></div>
+                <p class="field-error" id="email-error" aria-live="polite"></p>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field" data-field="phone">
+                <label for="contact-phone">Phone <span class="optional">(optional)</span></label>
+                <div class="input-wrap"><input id="contact-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="Your 10-digit number" aria-describedby="phone-error"></div>
+                <p class="field-error" id="phone-error" aria-live="polite"></p>
+              </div>
+              <div class="form-field" data-field="skinType">
+                <label for="skin-type">Skin type <span aria-hidden="true">*</span></label>
+                <div class="input-wrap"><select id="skin-type" name="skinType" required aria-describedby="skin-type-error"><option value="">Choose one</option><option value="Oily">Oily</option><option value="Dry">Dry</option><option value="Combination">Combination</option><option value="Sensitive">Sensitive</option><option value="Not sure">Not sure</option></select><span class="select-chevron" aria-hidden="true">⌄</span></div>
+                <p class="field-error" id="skin-type-error" aria-live="polite"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-field" data-field="topic">
+            <label for="contact-topic">What can we help with? <span aria-hidden="true">*</span></label>
+            <div class="input-wrap"><select id="contact-topic" name="topic" required aria-describedby="topic-error"><option value="">Choose a topic</option><option value="Product Question">Product Question</option><option value="Order Help">Order Help</option><option value="Skincare Advice">Skincare Advice</option><option value="Feedback">Feedback</option></select><span class="select-chevron" aria-hidden="true">⌄</span></div>
+            <p class="field-error" id="topic-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field" data-field="message">
+            <label for="contact-message">Your message <span aria-hidden="true">*</span></label>
+            <div class="input-wrap textarea-wrap"><textarea id="contact-message" name="message" rows="5" maxlength="500" required placeholder="Tell us a little more so we can help..." aria-describedby="message-error message-count"></textarea><span class="field-status" aria-hidden="true"></span></div>
+            <div class="message-meta"><p class="field-error" id="message-error" aria-live="polite"></p><span id="message-count" class="char-count" aria-live="polite">0/500</span></div>
+          </div>
+
+          <p class="form-note"><span aria-hidden="true">*</span> Required fields. This preview does not send or store your details.</p>
+          <button class="send-button" id="send-button" type="submit">Send Message <span aria-hidden="true">↗</span></button>
+          <p class="form-success" id="form-success" role="status" aria-live="polite" tabindex="-1" hidden></p>
+        </form>
+      </div>
+
+      <aside class="contact-aside reveal" aria-label="Other ways to reach us">
+        <div class="contact-info-card">
+          <p class="eyebrow">We’d love to hear from you</p>
+          <h2>A little hello goes <em>a long way.</em></h2>
+          <p class="aside-intro">Pick whichever way feels easiest. We’re here to make your Beauties experience a little brighter.</p>
+          <div class="info-list">
+            <article class="info-card"><span class="info-icon" aria-hidden="true">✉</span><div><h3>Email us</h3><a href="mailto:hello@beauties.example">hello@beauties.example</a><p>We usually reply within one business day.</p></div></article>
+            <article class="info-card"><span class="info-icon" aria-hidden="true">☎</span><div><h3>Give us a call</h3><a href="tel:+18005550184">+1 (800) 555-0184</a><p>We’re happy to help you find an answer.</p></div></article>
+            <article class="info-card"><span class="info-icon" aria-hidden="true">◷</span><div><h3>Working hours</h3><p>Monday–Friday, 9am–5pm PT</p><p>We take weekends to recharge, too.</p></div></article>
+            <article class="info-card"><span class="info-icon" aria-hidden="true">⌖</span><div><h3>Find our studio</h3><address>128 Garden Lane, Suite 4<br>Portland, OR 97205</address></div></article>
+          </div>
+          <div class="social-block">
+            <h3>Little moments on social</h3>
+            <div class="social-links">
+              <a href="https://www.instagram.com/" aria-label="Instagram (opens in a new tab)" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r="1"/></svg></a>
+              <a href="https://www.facebook.com/" aria-label="Facebook (opens in a new tab)" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h1.7V1.4C17 1.2 15.9 1 14.6 1 11.5 1 9.5 2.9 9.5 6.4V9H6v4h3.5v8H14Z"/></svg></a>
+              <a href="https://www.youtube.com/" aria-label="YouTube (opens in a new tab)" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 8s-.2-1.5-.8-2.2c-.8-.8-1.7-.8-2.1-.9C16.2 4.7 12 4.7 12 4.7s-4.2 0-7.1.2c-.4.1-1.3.1-2.1.9C2.2 6.5 2 8 2 8s-.2 1.8-.2 3.6v1.7C1.8 15 2 16.8 2 16.8s.2 1.5.8 2.2c.8.8 1.9.8 2.4.9 1.7.2 6.8.2 6.8.2s4.2 0 7.1-.2c.4-.1 1.3-.1 2.1-.9.6-.7.8-2.2.8-2.2s.2-1.8.2-3.6v-1.7C22.2 9.8 22 8 22 8Z"/><path class="play-icon" d="m10 9 5 3-5 3V9Z"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="map-placeholder" role="img" aria-label="Illustration of the Beauties studio, tucked among leafy plants">
+          <span class="map-sun" aria-hidden="true">☼</span><span class="map-pin" aria-hidden="true"><span class="pin-icon">⌖</span></span><span class="map-leaf leaf-left" aria-hidden="true">❧</span><span class="map-leaf leaf-right" aria-hidden="true">❧</span>
+          <span class="map-label">A little corner of calm</span>
+          <span class="map-address">128 Garden Lane · Portland</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="faq-section page-width" aria-labelledby="faq-title">
+      <div class="faq-heading reveal"><p class="eyebrow">A little clarity</p><h2 id="faq-title">A few things you <em>might wonder.</em></h2><p>Need a more personal answer? Our team is only a note away.</p></div>
+      <div class="faq-list reveal">
+        <details class="faq-item"><summary><span>How long does shipping usually take?</span><span class="faq-icon" aria-hidden="true">+</span></summary><p>Orders are usually processed within 1–2 business days. Delivery time varies by destination; your shipping confirmation will include the latest estimate.</p></details>
+        <details class="faq-item"><summary><span>What if I need to return an order?</span><span class="faq-icon" aria-hidden="true">+</span></summary><p>Reach out within 30 days of delivery and we’ll help you understand the return options for your order. Please include your order number so we can help faster.</p></details>
+        <details class="faq-item"><summary><span>Should I patch test a new skincare product?</span><span class="faq-icon" aria-hidden="true">+</span></summary><p>It’s a good idea, especially if your skin is sensitive. Follow the product’s directions and try a small amount on a discreet area first. Stop use if irritation develops.</p></details>
+        <details class="faq-item"><summary><span>How can I track my order?</span><span class="faq-icon" aria-hidden="true">+</span></summary><p>Use the tracking link in your shipping confirmation email. If you can’t find it, send us a message with the email used at checkout and we’ll take a look.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner page-width"><a class="wordmark" href="index.html">Beauties<span aria-hidden="true">.</span></a><p>Glow naturally, feel beautiful.</p><nav aria-label="Footer navigation"><a href="products.html">Shop</a><a href="routine.html">Routine Guide</a><a href="tips.html">Tips &amp; Ingredients</a></nav><small>© 2026 Beauties. Thoughtfully made for everyday care.</small></div></footer>
+</body>
+</html>

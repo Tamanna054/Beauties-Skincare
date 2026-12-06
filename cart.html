@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review your Beauties skincare favourites and prepare for checkout.">
+  <meta name="theme-color" content="#fcfaf7">
+  <meta property="og:title" content="Beauties | Thoughtful skincare for your skin">
+  <meta property="og:description" content="Discover gentle skincare, a routine that feels right, and thoughtful daily essentials.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/photo-1601049541289-9b1b7bbbfe19.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="glowroot/favicon.svg">
+  <title>Your Shopping Bag | Beauties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="cart.css">
+  <script src="products.js" defer></script>
+  <script src="glowroot/js/cart.js" defer></script>
+  <script src="glowroot/js/components.js" defer></script>
+  <script src="cart.js" defer></script>
+</head>
+<body>
+  <div class="announcement-bar">A little treat for your ritual: <strong>15% off your first order</strong><span aria-hidden="true">·</span>Complimentary shipping over ₹499</div>
+
+  <header class="site-header">
+    <nav class="main-nav page-width" aria-label="Main navigation">
+      <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-links">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="wordmark" href="index.html" aria-label="Beauties home">Beauties<span>.</span></a>
+      <div class="nav-links" id="primary-links">
+        <a href="index.html">Home</a><a href="products.html">Shop</a><a href="products.html#collection-categories">Categories</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a class="icon-button wishlist-link" href="#saved-products" aria-label="Saved products, 0 items" title="Saved for later">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 8.7c0 4.2-8.4 10-8.4 10s-8.4-5.8-8.4-10A4.4 4.4 0 0 1 12 6.1a4.4 4.4 0 0 1 8.4 2.6Z"/></svg><span class="counter wishlist-count" aria-live="polite">0</span>
+        </a>
+        <a class="icon-button cart-link" href="cart.html" aria-label="Shopping bag, 0 items" title="Shopping bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="counter cart-count" aria-live="polite">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="cart-intro page-width" aria-labelledby="page-title">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Shopping Cart</span></nav>
+      <p class="eyebrow">A little care, coming right up</p>
+      <h1 id="page-title">Your Shopping <em>Bag</em></h1>
+      <p class="intro-note">Thoughtful essentials for your everyday ritual.</p>
+    </section>
+
+    <section class="cart-section page-width" aria-label="Shopping bag">
+      <div class="empty-state" id="empty-state" hidden>
+        <div class="empty-illustration" aria-hidden="true">
+          <svg viewBox="0 0 200 160" fill="none"><path d="M47 58h106l-8 80H55l-8-80Z" fill="#F2E5DC"/><path d="M76 63V46a24 24 0 0 1 48 0v17" stroke="#8E7060" stroke-width="3" stroke-linecap="round"/><path d="M83 94c10-9 24-9 34 0M87 107c8 7 18 7 26 0" stroke="#B98577" stroke-width="3" stroke-linecap="round"/><path d="M34 41c4 0 7 3 7 7m125 28c0 5 4 9 9 9M62 145c0-5 4-9 9-9" stroke="#C9A796" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <p class="eyebrow">Your next ritual awaits</p>
+        <h2>Your Cart is Empty</h2>
+        <p>Discover your skincare favourites.</p>
+        <a class="button button-dark" href="products.html">Continue Shopping <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="cart-layout" id="cart-layout">
+        <div class="cart-main">
+          <div class="cart-heading"><h2>In your bag <span id="item-count-label"></span></h2><a href="products.html">Continue shopping <span aria-hidden="true">↗</span></a></div>
+          <div class="cart-items" id="cart-items" aria-live="polite"></div>
+          <section class="saved-section" id="saved-products" aria-labelledby="saved-title" hidden>
+            <div class="section-title"><h2 id="saved-title">Saved for later</h2><span class="soft-rule"></span></div>
+            <div class="saved-items" id="saved-items"></div>
+          </section>
+        </div>
+
+        <aside class="order-summary" id="order-summary" aria-labelledby="summary-title">
+          <p class="eyebrow">The lovely details</p>
+          <h2 id="summary-title">Order Summary</h2>
+          <div class="summary-lines">
+            <p><span>Subtotal</span><strong id="subtotal">₹0</strong></p>
+            <p class="discount-line" id="discount-line" hidden><span>Discount <span id="discount-label"></span></span><strong id="discount">−₹0</strong></p>
+            <p><span>Shipping</span><strong id="shipping">₹0</strong></p>
+          </div>
+          <p class="shipping-note" id="shipping-note"></p>
+          <form class="coupon-form" id="coupon-form">
+            <label for="coupon-code">Have a little code?</label>
+            <div class="coupon-entry"><input id="coupon-code" name="coupon" type="text" placeholder="Enter coupon code" autocomplete="off" aria-describedby="coupon-message"><button type="submit">Apply</button></div>
+            <p id="coupon-message" class="coupon-message" aria-live="polite"></p>
+          </form>
+          <div class="grand-total"><span>Total</span><strong id="grand-total">₹0</strong></div>
+          <p class="tax-note">Inclusive of all applicable taxes.</p>
+          <button class="button button-dark checkout-button" id="checkout-button" type="button">Continue to Checkout <span aria-hidden="true">→</span></button>
+          <p class="secure-note"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Your details stay safe with us</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="recommendations page-width" aria-labelledby="recommendations-title">
+      <div class="recommendation-heading"><div><p class="eyebrow">A few more favourites</p><h2 id="recommendations-title">Complete your <em>ritual</em></h2></div><a href="products.html">Shop all skincare <span aria-hidden="true">↗</span></a></div>
+      <div class="recommendation-grid" id="recommendation-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-main page-width">
+      <div class="footer-brand"><a class="wordmark" href="index.html">Beauties<span>.</span></a><p>Glow naturally,<br>feel beautiful.</p><div class="social-links"><a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noreferrer">ig</a><a href="https://pinterest.com" aria-label="Pinterest" target="_blank" rel="noreferrer">p</a><a href="https://tiktok.com" aria-label="TikTok" target="_blank" rel="noreferrer">tk</a></div></div>
+      <div class="footer-column"><h2>Explore</h2><a href="index.html">Home</a><a href="products.html">Shop all</a><a href="products.html#collection-categories">Categories</a><a href="index.html#about">Our story</a></div>
+      <div class="footer-column"><h2>Here to help</h2><a href="mailto:hello@beauties.example">Contact us</a><a href="mailto:hello@beauties.example?subject=Shipping%20question">Shipping &amp; returns</a><a href="mailto:hello@beauties.example?subject=Order%20help">Order help</a></div>
+      <div class="footer-note"><span aria-hidden="true">✳</span><p>A little more care<br>in every little thing.</p></div>
+    </div>
+    <div class="footer-bottom page-width"><p>© 2026 Beauties. All rights reserved.</p><p>Made for your everyday ritual.</p><a href="#page-title">Back to top ↑</a></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

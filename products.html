@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Beauties skincare essentials for every skin type.">
+  <meta name="theme-color" content="#fff8f0">
+  <meta property="og:title" content="Beauties | Thoughtful skincare for your skin">
+  <meta property="og:description" content="Discover gentle skincare, a routine that feels right, and thoughtful daily essentials.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/photo-1601049541289-9b1b7bbbfe19.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="glowroot/favicon.svg">
+  <title>Shop Skincare | Beauties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="products.css">
+  <script src="products.js" defer></script>
+  <script src="glowroot/js/cart.js" defer></script>
+  <script src="glowroot/js/components.js" defer></script>
+  <script src="glowroot/js/products.js" defer></script>
+</head>
+<body>
+  <div class="announcement-bar">Glow naturally, feel beautiful <span aria-hidden="true">✦</span> Free shipping on orders over ₹499</div>
+
+  <header class="site-header">
+    <nav class="main-nav page-width" aria-label="Main navigation">
+      <a class="wordmark" href="index.html" aria-label="Beauties home">Beauties<span aria-hidden="true">.</span></a>
+      <div class="nav-links" id="primary-links">
+        <a href="index.html">Home</a>
+        <a href="products.html" aria-current="page">Shop</a>
+        <a href="routine.html">Routine Guide</a>
+        <a href="quiz.html">Skin Quiz</a>
+      </div>
+      <button class="icon-button cart-trigger" id="open-cart" type="button" aria-label="Open shopping bag, 0 items" aria-controls="cart-drawer" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+        <span class="counter" id="cart-count" aria-live="polite" aria-atomic="true">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="shop-hero page-width" aria-labelledby="page-title">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Shop</span></nav>
+      <p class="eyebrow">Skincare, made thoughtful</p>
+      <h1 id="page-title">Find your <em>glow</em></h1>
+      <p class="hero-copy">Gentle, feel-good essentials for the skin you’re in.</p>
+    </section>
+
+    <section class="catalog page-width" aria-label="Skincare products">
+      <div class="filter-panel">
+        <div class="filter-group">
+          <h2>Shop by category</h2>
+          <div class="chip-list" id="category-filters" role="group" aria-label="Filter by category">
+            <button type="button" class="filter-chip is-active" data-category="all" aria-pressed="true">All products</button>
+            <button type="button" class="filter-chip" data-category="Face Wash" aria-pressed="false">Face Wash</button>
+            <button type="button" class="filter-chip" data-category="Toner" aria-pressed="false">Toner</button>
+            <button type="button" class="filter-chip" data-category="Face Serum" aria-pressed="false">Face Serum</button>
+            <button type="button" class="filter-chip" data-category="Moisturizer" aria-pressed="false">Moisturizer</button>
+            <button type="button" class="filter-chip" data-category="Sunscreen" aria-pressed="false">Sunscreen</button>
+            <button type="button" class="filter-chip" data-category="Face Masks" aria-pressed="false">Face Masks</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <h2>Shop by skin type</h2>
+          <div class="chip-list" id="skin-filters" role="group" aria-label="Filter by skin type">
+            <button type="button" class="filter-chip is-active" data-skin="all" aria-pressed="true">All skin types</button>
+            <button type="button" class="filter-chip" data-skin="oily" aria-pressed="false">Oily</button>
+            <button type="button" class="filter-chip" data-skin="dry" aria-pressed="false">Dry</button>
+            <button type="button" class="filter-chip" data-skin="combination" aria-pressed="false">Combination</button>
+            <button type="button" class="filter-chip" data-skin="sensitive" aria-pressed="false">Sensitive</button>
+          </div>
+        </div>
+        <div class="catalog-tools">
+          <label class="search-field" for="product-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="product-search" type="search" placeholder="Search products or ingredients" autocomplete="off">
+          </label>
+          <label class="sort-field" for="sort-products">Sort
+            <select id="sort-products">
+              <option value="featured">Most popular</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+              <option value="rating">Top rated</option>
+            </select>
+          </label>
+          <label class="sort-field" for="minimum-price">Minimum price
+            <input id="minimum-price" type="number" min="0" inputmode="numeric" placeholder="₹0">
+          </label>
+          <label class="sort-field" for="maximum-price">Maximum price
+            <input id="maximum-price" type="number" min="0" inputmode="numeric" placeholder="No limit">
+          </label>
+          <label class="sort-field" for="minimum-rating">Rating
+            <select id="minimum-rating"><option value="0">Any rating</option><option value="4">4★ and up</option><option value="4.8">4.8★ and up</option></select>
+          </label>
+        </div>
+      </div>
+
+      <div class="results-row"><p id="product-count" aria-live="polite">Loading products…</p><button class="clear-filters" id="clear-filters" type="button">Clear filters</button></div>
+      <div class="product-grid" id="product-grid" aria-live="polite" aria-busy="true">
+        <div class="product-skeleton" aria-hidden="true"><div class="skeleton-photo"></div><div class="skeleton-copy"><span></span><span></span><span></span></div></div>
+        <div class="product-skeleton" aria-hidden="true"><div class="skeleton-photo"></div><div class="skeleton-copy"><span></span><span></span><span></span></div></div>
+        <div class="product-skeleton" aria-hidden="true"><div class="skeleton-photo"></div><div class="skeleton-copy"><span></span><span></span><span></span></div></div>
+        <div class="product-skeleton" aria-hidden="true"><div class="skeleton-photo"></div><div class="skeleton-copy"><span></span><span></span><span></span></div></div>
+      </div>
+      <section class="empty-state" id="empty-state" hidden aria-labelledby="empty-title">
+        <span aria-hidden="true">☼</span><h2 id="empty-title">No products found</h2>
+        <p>Try a different search or clear your filters to explore all of our skincare.</p>
+        <button class="button button-dark" id="empty-clear" type="button">Clear filters</button>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner page-width">
+      <a class="wordmark" href="index.html">Beauties<span aria-hidden="true">.</span></a>
+      <p>Glow naturally, feel beautiful.</p>
+      <nav aria-label="Footer navigation"><a href="routine.html">Routine Guide</a><a href="quiz.html">Skin Quiz</a><a href="products.html">Shop</a></nav>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true" inert>
+    <div class="drawer-header"><div><p class="eyebrow">Your Beauties edit</p><h2 id="drawer-title">Your bag <span id="drawer-item-count">(0)</span></h2></div><button class="icon-button close-drawer" id="close-cart" type="button" aria-label="Close shopping bag">×</button></div>
+    <div class="drawer-items" id="drawer-items" aria-live="polite"></div>
+    <div class="drawer-empty" id="drawer-empty"><p>Your bag is waiting for a little glow.</p><button class="button button-outline" id="continue-shopping" type="button">Continue shopping</button></div>
+    <div class="drawer-footer" id="drawer-footer" hidden>
+      <p class="shipping-note" id="shipping-note"></p>
+      <div class="drawer-total"><span>Subtotal</span><strong id="cart-total">₹0</strong></div>
+      <a class="button button-dark full-cart-link" href="glowroot-cart.html">View full cart <span aria-hidden="true">→</span></a>
+      <button class="button button-outline clear-cart" id="clear-cart" type="button">Clear cart</button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden></div>
+  <section class="quick-view" id="quick-view" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true" inert>
+    <button class="icon-button modal-close" id="close-modal" type="button" aria-label="Close quick view">×</button>
+    <div class="modal-content" id="modal-content"></div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

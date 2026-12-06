@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Take the Beauties skin quiz for a simple skin type and routine suggestion.">
+  <meta name="theme-color" content="#fff8f0">
+  <meta property="og:title" content="Beauties | Thoughtful skincare for your skin">
+  <meta property="og:description" content="Discover gentle skincare, a routine that feels right, and thoughtful daily essentials.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/photo-1601049541289-9b1b7bbbfe19.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="glowroot/favicon.svg">
+  <title>Skin Quiz | Beauties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="quiz.css">
+  <script src="products.js" defer></script>
+  <script src="glowroot/js/cart.js" defer></script>
+  <script src="glowroot/js/components.js" defer></script>
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="quiz.html" aria-label="Beauties home">Beauties<i aria-hidden="true">.</i></a>
+    <a class="header-link" href="routine.html">Routine guide <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="quiz-intro" aria-labelledby="page-title">
+      <p class="eyebrow"><span aria-hidden="true">✳</span> A little insight, just for you</p>
+      <h1 id="page-title">Let’s get to know<br><em>your lovely skin.</em></h1>
+      <p>Five quick questions to find your skin type and a routine to start with. There are no wrong answers—just go with what feels most like you.</p>
+    </section>
+
+    <section class="quiz-card" aria-label="Skin type quiz">
+      <div class="quiz-progress">
+        <div class="progress-label"><span id="question-count">Question 1 of 5</span><span id="progress-percent">20%</span></div>
+        <div class="progress-track" id="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="1"><span id="progress-fill"></span></div>
+      </div>
+
+      <form id="quiz-form" novalidate>
+        <fieldset class="question-content" id="question-content">
+          <legend class="question-title" id="question-title"></legend>
+          <p class="question-hint">Choose the answer that feels most familiar.</p>
+          <div class="answer-grid" id="answer-options" role="radiogroup" aria-labelledby="question-title"></div>
+          <p class="validation-message" id="validation-message" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="quiz-actions" id="quiz-actions">
+          <button class="button button-quiet" id="back-button" type="button">← Back</button>
+          <button class="button button-restart" id="restart-button" type="button">Restart</button>
+          <button class="button button-primary" id="next-button" type="submit" disabled>Next <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+
+      <section class="result-panel" id="result-panel" aria-labelledby="result-title" tabindex="-1" hidden aria-live="polite">
+        <div class="result-icon" id="result-emoji" aria-hidden="true"></div>
+        <p class="eyebrow">Your skin, understood</p>
+        <h2 id="result-title"></h2>
+        <p class="result-description" id="result-description"></p>
+        <div class="ingredient-section">
+          <h3>Your feel-good ingredients</h3>
+          <ul class="ingredient-list" id="ingredient-list"></ul>
+        </div>
+        <div class="result-routine" id="result-routine" aria-label="Recommended morning and night routine"></div>
+        <div class="result-actions">
+          <a class="button button-primary" id="routine-link" href="routine.html">View my full routine <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" id="products-link" href="products.html">Shop these products <span aria-hidden="true">↗</span></a>
+          <button class="button button-quiet" id="retake-button" type="button">Retake Quiz</button>
+        </div>
+        <p class="result-note" id="result-note">A helpful starting point, not a diagnosis. Your skin can change over time.</p>
+      </section>
+    </section>
+
+    <p class="gentle-note"><span aria-hidden="true">♡</span> Take your time. Your skin story is yours alone.</p>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="quiz.html" aria-label="Beauties home">Beauties<i aria-hidden="true">.</i></a>
+    <p>Care for your skin. Come home to yourself.</p>
+    <span>Made with a little love <span aria-hidden="true">♡</span></span>
+  </footer>
+</body>
+</html>

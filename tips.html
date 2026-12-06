@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A thoughtful guide to skincare ingredients, routines and everyday skin care from Beauties.">
+  <meta name="theme-color" content="#fff8f0">
+  <meta property="og:title" content="Beauties | Thoughtful skincare for your skin">
+  <meta property="og:description" content="Discover gentle skincare, a routine that feels right, and thoughtful daily essentials.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/photo-1601049541289-9b1b7bbbfe19.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="glowroot/favicon.svg">
+  <title>Tips &amp; Ingredients | Beauties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="tips.css">
+  <script src="products.js" defer></script>
+  <script src="glowroot/js/cart.js" defer></script>
+  <script src="glowroot/js/components.js" defer></script>
+  <script src="tips.js" defer></script>
+</head>
+<body class="tips-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="reading-progress" id="reading-progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="reading-progress-fill"></span></div>
+
+  <div class="announcement-bar">A little more care, every day <span aria-hidden="true">✦</span> Thoughtful tips from Beauties</div>
+  <header class="site-header">
+    <nav class="main-nav page-width" aria-label="Main navigation">
+      <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <a class="wordmark" href="index.html" aria-label="Beauties home">Beauties<span aria-hidden="true">.</span></a>
+      <div class="nav-links" id="primary-links"><a href="index.html">Home</a><a href="products.html">Shop</a><a href="routine.html">Routine Guide</a><a href="tips.html" aria-current="page">Tips &amp; Ingredients</a></div>
+      <a class="icon-button cart-trigger" href="glowroot-cart.html" aria-label="Shopping bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg></a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-intro page-width" aria-labelledby="page-title">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Tips &amp; Ingredients</span></nav>
+      <div class="intro-copy"><p class="eyebrow">A gentler guide to your routine</p><h1 id="page-title">Tips &amp; <em>Ingredients</em></h1><p>Clear, considered notes on the ingredients in your cabinet and the little habits that make a routine feel like yours.</p></div>
+      <div class="intro-art" aria-hidden="true"><span class="intro-orbit orbit-one"></span><span class="intro-orbit orbit-two"></span><span class="intro-leaf">✳</span><span class="intro-art-label">Beauties<br>field notes</span></div>
+    </section>
+
+    <section class="featured-section page-width" aria-labelledby="featured-heading">
+      <div class="section-heading"><div><p class="eyebrow">A good place to begin</p><h2 id="featured-heading">In the <em>spotlight</em></h2></div><span class="section-index">01 / THE EDIT</span></div>
+      <div id="featured-article"></div>
+    </section>
+
+    <section class="library-section" id="article-library" aria-labelledby="library-heading">
+      <div class="page-width">
+        <div class="section-heading library-heading"><div><p class="eyebrow">Little notes, useful knowledge</p><h2 id="library-heading">Explore the <em>journal</em></h2></div><p class="library-note">Take what’s useful. Keep it gentle.</p></div>
+        <div class="article-controls">
+          <nav class="category-chips" id="category-filters" aria-label="Filter articles by category">
+            <button class="filter-chip is-active" type="button" data-category="All" aria-pressed="true">All</button>
+            <button class="filter-chip" type="button" data-category="Ingredients" aria-pressed="false">Ingredients</button>
+            <button class="filter-chip" type="button" data-category="Routine" aria-pressed="false">Routine</button>
+            <button class="filter-chip" type="button" data-category="Myths" aria-pressed="false">Myths</button>
+            <button class="filter-chip" type="button" data-category="Sunscreen" aria-pressed="false">Sunscreen</button>
+            <button class="filter-chip" type="button" data-category="Diet & Lifestyle" aria-pressed="false">Diet &amp; Lifestyle</button>
+            <button class="filter-chip saved-chip" type="button" data-category="Saved" aria-pressed="false"><span aria-hidden="true">♡</span> Saved Articles <span class="saved-count" id="saved-count">0</span></button>
+          </nav>
+          <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><span class="visually-hidden">Search article titles and summaries</span><input id="article-search" type="search" placeholder="Search tips &amp; ingredients" autocomplete="off"></label>
+        </div>
+        <div class="results-line"><p id="results-count" aria-live="polite">9 articles</p><button class="clear-filters" id="clear-filters" type="button">Clear filters</button></div>
+        <div class="article-grid" id="article-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden><span aria-hidden="true">✳</span><h3>No articles found</h3><p>Try another search, or clear your filters to explore all the field notes.</p><button class="button button-dark" id="empty-reset" type="button">Show all articles</button></div>
+      </div>
+    </section>
+
+    <section class="cheat-section" id="cheat-sheet" aria-labelledby="cheat-title">
+      <div class="page-width">
+        <div class="section-heading cheat-heading"><div><p class="eyebrow">A quick reference for your shelf</p><h2 id="cheat-title">Ingredient <em>cheat sheet</em></h2></div><p class="cheat-intro">A starting point, not a prescription. Formulas differ, so check product directions and introduce new products gradually.</p></div>
+        <div class="table-scroll" role="region" aria-label="Ingredient cheat sheet, scroll horizontally to see all columns" tabindex="0">
+          <table class="ingredient-table">
+            <thead><tr><th scope="col">Ingredient</th><th scope="col">Commonly chosen for</th><th scope="col">Often suits</th><th scope="col">Avoid mixing with</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="ingredient-dot dot-peach"></span>Vitamin C</th><td>A brightening step in a morning routine</td><td>Most skin types; start slowly if sensitive</td><td>If your routine is sensitive, separate from strong retinoids or exfoliating acids.</td></tr>
+              <tr><th scope="row"><span class="ingredient-dot dot-sage"></span>Niacinamide</th><td>A versatile ingredient for balanced-looking skin</td><td>Most skin types</td><td>No common pairing to avoid; introduce one new formula at a time.</td></tr>
+              <tr><th scope="row"><span class="ingredient-dot dot-blue"></span>Hyaluronic acid</th><td>A hydration-focused layer</td><td>Most skin types, including dry-feeling skin</td><td>Often layers easily; follow with moisturizer if that suits your routine.</td></tr>
+              <tr><th scope="row"><span class="ingredient-dot dot-rose"></span>Salicylic acid</th><td>A leave-on or rinse-off exfoliating step</td><td>Often chosen for oily-feeling skin</td><td>Avoid stacking multiple exfoliants in one routine, especially at first.</td></tr>
+              <tr><th scope="row"><span class="ingredient-dot dot-amber"></span>Retinol</th><td>An evening skincare step for experienced routines</td><td>Those who tolerate it; begin with low frequency</td><td>Introduce gradually; separate from exfoliating acids if irritation is a concern.</td></tr>
+              <tr><th scope="row"><span class="ingredient-dot dot-green"></span>Ceramides</th><td>A supportive moisturizer step</td><td>Most skin types, including dry-feeling skin</td><td>No common pairing to avoid; often used alongside other ingredients.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">These notes are for general education and aren’t a substitute for advice from a qualified professional.</p>
+      </div>
+    </section>
+
+    <section class="newsletter-section" aria-labelledby="newsletter-title">
+      <div class="newsletter-inner page-width"><div><p class="eyebrow">A note from Beauties</p><h2 id="newsletter-title">A little thoughtful<br><em>care, in your inbox.</em></h2></div><div class="newsletter-copy"><p>Occasional ingredient notes and routine ideas. Just the useful bits.</p><form class="newsletter-form" id="newsletter-form" novalidate><label class="visually-hidden" for="newsletter-email">Your email address</label><input id="newsletter-email" type="email" placeholder="Your email address" autocomplete="email" required><button type="submit">Join the list <span aria-hidden="true">↗</span></button></form><p class="form-message" id="form-message" aria-live="polite"></p></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner page-width"><a class="wordmark" href="index.html">Beauties<span aria-hidden="true">.</span></a><p>Glow naturally, feel beautiful.</p><nav aria-label="Footer navigation"><a href="products.html">Shop</a><a href="routine.html">Routine Guide</a><a href="#cheat-sheet">Ingredient cheat sheet</a></nav><small>© 2026 Beauties. Thoughtfully made for everyday care.</small></div></footer>
+
+  <div class="article-modal" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-summary" hidden>
+    <div class="modal-backdrop" data-modal-dismiss></div>
+    <div class="modal-panel" role="document" tabindex="-1">
+      <div class="modal-progress-track" aria-hidden="true"><span id="modal-progress-fill"></span></div>
+      <button class="modal-close icon-button" id="modal-close" type="button" aria-label="Close article"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      <div class="modal-scroll" id="modal-scroll"><div class="modal-article" id="modal-article"></div></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

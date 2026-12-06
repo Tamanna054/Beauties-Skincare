@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build a gentle, personalized morning and night skincare routine with Beauties.">
+  <meta name="theme-color" content="#fff8f0">
+  <meta property="og:title" content="Beauties | Thoughtful skincare for your skin">
+  <meta property="og:description" content="Discover gentle skincare, a routine that feels right, and thoughtful daily essentials.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/photo-1601049541289-9b1b7bbbfe19.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="glowroot/favicon.svg">
+  <title>Your Routine Guide | Beauties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="routine.css">
+  <script src="products.js" defer></script>
+  <script src="glowroot/js/cart.js" defer></script>
+  <script src="glowroot/js/components.js" defer></script>
+  <script src="routine.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="routine.html" aria-label="Beauties home">Beauties<i aria-hidden="true">.</i></a>
+    <a class="header-link" href="#routine">Your routine <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✳</span> A little care, every day</p>
+        <h1 id="page-title">Your skin, your<br><em>own kind of glow.</em></h1>
+        <p class="hero-intro">A thoughtful routine should feel like a moment for you. Choose your skin type and we’ll help you find your rhythm.</p>
+        <p class="saved-skin-type" id="saved-skin-type" aria-live="polite" hidden></p>
+        <a class="hero-link" href="#skin-selector">Find your routine <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="sun-shape"></span><span class="art-leaf leaf-one"></span><span class="art-leaf leaf-two"></span>
+        <span class="art-flower">✳</span><span class="art-bottle"><i></i></span>
+        <span class="art-caption">a softer kind<br>of skincare</span>
+      </div>
+    </section>
+
+    <section class="routine-section" id="routine" aria-labelledby="routine-title">
+      <div class="section-heading">
+        <p class="eyebrow">Made for you</p>
+        <h2 id="routine-title">Let’s find your <em>feel-good routine.</em></h2>
+        <p>Every skin is different. Start with what feels most like yours.</p>
+      </div>
+
+      <div class="skin-selector-wrap" id="skin-selector">
+        <h3 class="selector-label">My skin feels...</h3>
+        <div class="skin-selector" role="group" aria-label="Choose your skin type">
+          <button class="skin-card is-active" type="button" data-skin="oily" aria-pressed="true"><span class="skin-emoji" aria-hidden="true">💧</span><span>Oily</span><small>Shiny by midday</small></button>
+          <button class="skin-card" type="button" data-skin="dry" aria-pressed="false"><span class="skin-emoji" aria-hidden="true">🌾</span><span>Dry</span><small>Feels tight or flaky</small></button>
+          <button class="skin-card" type="button" data-skin="combination" aria-pressed="false"><span class="skin-emoji" aria-hidden="true">🌿</span><span>Combination</span><small>Oily here, dry there</small></button>
+          <button class="skin-card" type="button" data-skin="sensitive" aria-pressed="false"><span class="skin-emoji" aria-hidden="true">🌸</span><span>Sensitive</span><small>Likes a gentle touch</small></button>
+        </div>
+      </div>
+
+      <div class="routine-toolbar">
+        <div class="routine-title-group">
+          <span class="routine-sparkle" aria-hidden="true">✳</span>
+          <div><p class="eyebrow">Your daily ritual</p><h3 id="routine-subtitle">Oily skin routine</h3></div>
+        </div>
+        <div class="routine-tabs" role="tablist" aria-label="Choose routine time">
+          <button class="routine-tab is-active" id="morning-tab" type="button" role="tab" aria-selected="true" aria-controls="routine-panel" data-time="morning">☀ Morning</button>
+          <button class="routine-tab" id="night-tab" type="button" role="tab" aria-selected="false" aria-controls="routine-panel" data-time="night">☾ Night</button>
+        </div>
+      </div>
+
+      <div class="progress-card" aria-label="Routine progress">
+        <div class="progress-top"><span id="progress-label">Your morning progress</span><strong id="progress-count">0 of 5 complete</strong></div>
+        <div class="progress-track" id="progress-track" role="progressbar" aria-label="Routine completion" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><span id="progress-fill"></span></div>
+        <p id="progress-encouragement" aria-live="polite">One little step at a time. You’ve got this.</p>
+      </div>
+
+      <div class="routine-panel" id="routine-panel" role="tabpanel" aria-labelledby="morning-tab" tabindex="0">
+        <div class="routine-timeline" id="routine-steps" aria-live="polite"></div>
+        <div class="routine-finish" id="routine-finish" hidden><span aria-hidden="true">✳</span> That’s your ritual, done with care.</div>
+      </div>
+      <a class="button button-primary routine-shop-link" id="routine-shop-link" href="products.html">Shop these products <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="care-notes" aria-labelledby="care-title">
+      <div class="care-heading">
+        <p class="eyebrow">A few gentle reminders</p>
+        <h2 id="care-title">Little things that <em>make a difference.</em></h2>
+      </div>
+      <div class="care-grid">
+        <article class="care-card do-card">
+          <div class="care-card-heading"><span aria-hidden="true">♡</span><h3>Do</h3></div>
+          <ul>
+            <li>Patch test new products before adding them to your routine.</li>
+            <li>Introduce one new active at a time and give skin time to adjust.</li>
+            <li>Use sunscreen every morning and reapply when you’re outdoors.</li>
+            <li>Keep your routine gentle and consistent.</li>
+          </ul>
+        </article>
+        <article class="care-card dont-card">
+          <div class="care-card-heading"><span aria-hidden="true">⌁</span><h3>Don’t</h3></div>
+          <ul>
+            <li>Layer several new active ingredients all at once.</li>
+            <li>Scrub, pick, or push through discomfort or irritation.</li>
+            <li>Skip sunscreen just because the day looks cloudy.</li>
+            <li>Expect overnight changes; skin care takes patience.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="care-disclaimer">Your skin is personal. If irritation persists, pause new products and check in with a dermatologist.</p>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-title">
+      <div class="faq-intro"><p class="eyebrow">A little clarity</p><h2 id="faq-title">Good questions,<br><em>gentle answers.</em></h2><p>Skincare doesn’t have to be complicated. Here are a few helpful basics.</p></div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How do I know my skin type?</summary>
+          <p>Notice how your skin feels after a gentle cleanse and a little time without products. Oily skin often gets shiny, dry skin may feel tight, combination skin can be both, and sensitive skin may react easily. Skin can change with seasons, too.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need a different routine in the morning and at night?</summary>
+          <p>They can be similar, but morning care usually finishes with sunscreen. At night, focus on gently cleansing away the day and supporting your skin with comfortable hydration.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How long should I wait between skincare steps?</summary>
+          <p>Give each layer a moment to settle—usually around 30 to 60 seconds is plenty. There’s no need to rush or wait for an exact number; comfortable layering matters most.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="closing-note" aria-label="Beauties skincare note">
+      <span aria-hidden="true">✳</span>
+      <p>Come as you are.<br><em>Your glow is already yours.</em></p>
+      <span aria-hidden="true">✳</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="routine.html" aria-label="Beauties home">Beauties<i aria-hidden="true">.</i></a>
+    <p>Care for your skin. Come home to yourself.</p>
+    <span>Made with a little love <span aria-hidden="true">♡</span></span>
+  </footer>
+</body>
+</html>
